@@ -1,6 +1,6 @@
 ---
 - name: install maven
-  hosts: 192.169.124.143
+  hosts: all
   become: yes
   tasks:
     - name: install maven
